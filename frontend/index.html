@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SleepyStory</title>
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="app">
+
+    <div class="header">
+      <h1>🌙 SleepyStory</h1>
+      <p class="subtitle">Histórias mágicas para uma boa noite de sono</p>
+    </div>
+
+    <!-- 📥 FORM -->
+    <div class="form">
+
+      <div class="input-group">
+        <input id="nome" placeholder="Nome da criança" />
+      </div>
+
+      <div class="input-group">
+        <input id="tema" placeholder="Tema (ex: dragão, espaço...)" />
+      </div>
+
+      <div class="input-group">
+        <input id="idade" type="number" placeholder="Idade" />
+      </div>
+
+      <button id="btn" class="btn-primary">
+        ✨ Criar História
+      </button>
+
+    </div>
+
+
+    <div id="status" class="status">
+      <!-- preenchido via JS -->
+    </div>
+
+  
+    <div class="story-container">
+      <div id="resultado" class="story"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
